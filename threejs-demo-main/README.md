@@ -82,4 +82,4 @@ http://localhost:5173
 
 也欢迎加我微信：devzhouxun，一起交流学习。
 
-![勋染的微信二维码](https://github.com/zhouxun0803/personal-data/blob/main/images/wx01.jpg)
+![勋染的微信二维码](https://devzx.top/wx-qr-code01.jpg)
