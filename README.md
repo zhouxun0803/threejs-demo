@@ -78,8 +78,8 @@ http://localhost:5173
 
 ## 联系
 
-欢迎关注公众号：三木前端笔记，获取更多前端技术干货。
+欢迎关注公众号：勋染，获取更多前端技术干货。
 
-也欢迎加我微信：sanmu1598，一起交流学习。
+也欢迎加我微信：devzhouxun，一起交流学习。
 
-![三木前端笔记](https://gitee.com/calmound/threejs-demo/raw/main/vx.jpg)
+![勋染的微信二维码](https://github.com/zhouxun0803/personal-data/blob/main/images/wx01.jpg)
